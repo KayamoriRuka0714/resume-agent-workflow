@@ -1,0 +1,18 @@
+姓名：时佳佳
+身份：大二在读学生 (计算机相关专业)
+
+【核心技能】
+1. 编程语言：熟练掌握 Python、熟悉 Java 与 SQL 语句。
+2. 开发工具：熟练使用 PyCharm、Cursor、Claude Code 进行辅助编码（具备 AI 辅助开发/Vibecoding 经验）。
+3. 数据库：熟悉 MySQL 数据库的基本操作与增删改查。
+4. AI 领域：熟悉主流大模型（如 OpenAI、DeepSeek）的 API 调用与 Prompt 基本工程，了解流式输出（Stream）。
+
+【项目经历】
+项目名称：基于 Python 的 AI 自动化助手 (个人练手项目)
+项目描述：
+1. 使用 Python 的 requests 和 openai 库，实现了对接大模型 API 的后端脚本。
+2. 设计了基础的 Prompt 模板，能够让大模型按特定格式返回结构化数据。
+3. 在本地环境中完成了代码的调试与部署，掌握了基础的 Agent 状态流转逻辑。
+
+【求职意向】
+AI Agent 研发实习生 / Python 开发实习生
